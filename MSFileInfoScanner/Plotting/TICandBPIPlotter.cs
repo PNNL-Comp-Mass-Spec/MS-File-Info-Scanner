@@ -255,6 +255,7 @@ namespace MSFileInfoScanner.Plotting
         /// </summary>
         /// <param name="myPlot">Plot model</param>
         /// <param name="points">Data points</param>
+        [CLSCompliant(false)]
         public static void AddOxyPlotLineSeries(PlotModel myPlot, IReadOnlyCollection<DataPoint> points)
         {
             // Generate a black curve with no symbols
