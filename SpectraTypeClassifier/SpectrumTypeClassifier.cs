@@ -14,7 +14,7 @@ namespace SpectraTypeClassifier
     [CLSCompliant(true)]
     public class SpectrumTypeClassifier : EventNotifier
     {
-        // Ignore Spelling: centroided, centroiding, diff, Diffs, dta, ppmDiffs, PpmDiffThreshold
+        // Ignore Spelling: centroided, centroiding, diff, Diffs, dta, ppmDiffs, PpmDiffThreshold, thresholded
 
         /// <summary>
         /// Default spacing between adjacent data points for deciding that data is thresholded (default is 50 ppm)
@@ -61,7 +61,7 @@ namespace SpectraTypeClassifier
         private readonly Dictionary<int, int> mCentroidedSpectra;
 
         /// <summary>
-        /// Centroided spectra that were mis-classified as profile mode
+        /// Centroided spectra that were misclassified as profile mode
         /// </summary>
         /// <remarks>Tracks the number of spectra at each MSLevel (1 for MS1, 2 for MS2, etc.)</remarks>
         private readonly Dictionary<int, int> mCentroidedSpectraClassifiedAsProfile;
